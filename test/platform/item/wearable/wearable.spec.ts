@@ -203,6 +203,21 @@ describe('Wearable representation tests', () => {
     ).toEqual(true)
   })
 
+  describe('useVertexColor', () => {
+    it('wearable with a boolean useVertexColor is valid', () => {
+      expect(Wearable.validate({ ...wearable, data: { ...wearable.data, useVertexColor: true } })).toEqual(true)
+      expect(Wearable.validate({ ...wearable, data: { ...wearable.data, useVertexColor: false } })).toEqual(true)
+    })
+
+    it('wearable with useVertexColor set to null is valid', () => {
+      expect(Wearable.validate({ ...wearable, data: { ...wearable.data, useVertexColor: null } })).toEqual(true)
+    })
+
+    it('wearable with a non-boolean useVertexColor fails', () => {
+      expect(Wearable.validate({ ...wearable, data: { ...wearable.data, useVertexColor: 'true' } })).toEqual(false)
+    })
+  })
+
   describe('springBones', () => {
     const springBones = {
       version: 1,

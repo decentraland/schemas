@@ -67,6 +67,10 @@ export namespace WearableJson {
             type: 'boolean',
             nullable: true
           },
+          useVertexColor: {
+            type: 'boolean',
+            nullable: true
+          },
           springBones: {
             ...SpringBonesData.schema,
             nullable: true

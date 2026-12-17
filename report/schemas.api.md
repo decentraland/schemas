@@ -5703,6 +5703,7 @@ export type Wearable = BaseItem & {
         removesDefaultHiding?: HideableWearableCategory[];
         blockVrmExport?: boolean;
         outlineCompatible?: boolean;
+        useVertexColor?: boolean;
         springBones?: SpringBonesData | null;
     };
 } & (StandardProps | ThirdPartyProps);

@@ -19,6 +19,7 @@ export type Wearable = BaseItem & {
     removesDefaultHiding?: HideableWearableCategory[]
     blockVrmExport?: boolean
     outlineCompatible?: boolean
+    useVertexColor?: boolean
     springBones?: SpringBonesData | null
   }
 } & (StandardProps | ThirdPartyProps)
@@ -65,6 +66,10 @@ export namespace Wearable {
             nullable: true
           },
           outlineCompatible: {
+            type: 'boolean',
+            nullable: true
+          },
+          useVertexColor: {
             type: 'boolean',
             nullable: true
           },
